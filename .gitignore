@@ -1,0 +1,42 @@
+*.bak
+*-cache.lib
+*-cache.dcm
+*.sch-bak
+*.kicad_sch-bak
+*.kicad_pcb-bak
+*.pro.user
+*.kicad_pro.user
+*.kicad_wks
+*.cache
+
+# Manufacturing outputs (optional, depending on workflow)
+# Uncomment these if you don't want to track Gerber files, drill files, etc.
+# *.gbr
+# *.drl
+# *.zip
+# *.pos
+# *.cmp
+# *.fab
+# *.rpt
+
+*.log
+
+# 3D model cache files
+# If you have 3D models in your project, consider ignoring their cache files.
+# *.wrl
+# *.step
+# *.stl
+
+.DS_Store
+Thumbs.db
+*.000
+*.bak
+*.bck
+*.kicad_pcb-bak
+*~
+_autosave-*
+*.tmp
+*.net
+.dsn
+
+production
